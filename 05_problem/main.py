@@ -6,10 +6,6 @@ from models.booking import Booking
 from services.room_inventory import Room_Inventory
 
 
-# ---------------------------------
-# 1. Create customers
-# ---------------------------------
-
 customer1 = Customer(
     101, "Sujal", "sujal@gmail.com",
     "9876543210", "Premium"
@@ -21,20 +17,12 @@ customer2 = Customer(
 )
 
 
-# ---------------------------------
-# 2. Create rooms
-# ---------------------------------
-
 room1 = Room(201, "Standard", 2000, 2)
 room2 = Room(202, "Deluxe", 3500, 2)
 room3 = Room(203, "Suite", 6000, 4)
 room4 = Room(204, "Presidential", 10000, 5)
 room5 = Room(205, "Standard", 2000, 2)
 
-
-# ---------------------------------
-# 3. Create room inventory
-# ---------------------------------
 
 inventory = Room_Inventory()
 
@@ -45,10 +33,6 @@ inventory.add_room(room4)
 inventory.add_room(room5)
 
 
-# ---------------------------------
-# 4. Create booking dates
-# ---------------------------------
-
 check_in_1 = date(2026, 12, 10)
 check_out_1 = date(2026, 12, 13)
 
@@ -58,10 +42,6 @@ check_out_2 = date(2026, 12, 15)
 check_in_3 = date(2026, 12, 13)
 check_out_3 = date(2026, 12, 16)
 
-
-# ---------------------------------
-# 5. First booking
-# ---------------------------------
 
 booking1 = Booking(
     501,
@@ -74,10 +54,6 @@ booking1 = Booking(
 inventory.add_booking(booking1)
 
 
-# ---------------------------------
-# 6. Second booking - overlapping
-# ---------------------------------
-
 booking2 = Booking(
     502,
     customer2,
@@ -88,10 +64,6 @@ booking2 = Booking(
 
 inventory.add_booking(booking2)
 
-
-# ---------------------------------
-# 7. Third booking - no overlap
-# ---------------------------------
 
 booking3 = Booking(
     503,
